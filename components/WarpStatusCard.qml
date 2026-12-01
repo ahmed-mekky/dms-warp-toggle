@@ -2,8 +2,9 @@ import QtQuick
 import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
-// DMS 1.4.x compatibility: DankToggle/DankDropdown are the names available there.
+// DMS 1.4.x compatibility: DToggle/DankDropdown are the names available there.
 // The DCommon.Widgets replacements only exist in newer releases.
 
 StyledRect {
@@ -216,7 +217,7 @@ StyledRect {
                 color: root.statusContainerColor
                 border.width: 0
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     property real spinAngle: 0
 
@@ -277,7 +278,7 @@ StyledRect {
                 }
             }
 
-            DankToggle {
+            DToggle {
                 hideText: true
                 checked: root.isConnected
                 toggling: root.isBusy || root.isConnecting || root.isApplyingMode
@@ -297,7 +298,7 @@ StyledRect {
             width: parent.width
             spacing: Theme.spacingM
 
-            DankIcon {
+            DIcon {
                 name: "tune"
                 size: Theme.iconSizeSmall + Theme.spacingXS
                 color: Theme.surfaceVariantText
@@ -312,7 +313,7 @@ StyledRect {
                 Layout.alignment: Qt.AlignVCenter
             }
 
-            DankIcon {
+            DIcon {
                 visible: root.isSwitchingMode
                 name: "sync"
                 size: Theme.iconSizeSmall + Theme.spacingXS
@@ -331,7 +332,7 @@ StyledRect {
                 }
             }
 
-            DankDropdown {
+            DDropdown {
                 compactMode: true
                 dropdownWidth: Theme.iconSize * 7 + Theme.spacingM
                 currentValue: root.isSwitchingMode ? I18n.tr("Applying...", "WARP mode applying") : root.modeLabel(root.operationMode)
@@ -346,7 +347,7 @@ StyledRect {
             width: parent.width
             spacing: Theme.spacingM
 
-            DankIcon {
+            DIcon {
                 name: "account_circle"
                 size: Theme.iconSizeSmall + Theme.spacingXS
                 color: Theme.surfaceVariantText

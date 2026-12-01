@@ -10,7 +10,7 @@
     "capabilities": ["warp-toggle", "dankbar-widget"],
     "component": "./WarpToggle.qml",
     "settings": "./WarpToggleSettings.qml",
-    "requires_dms": ">=1.4.0",
+    "requires_dms": ">=2.0.0",
     "requires": ["warp-cli"],
     "permissions": [
         "settings_read",
